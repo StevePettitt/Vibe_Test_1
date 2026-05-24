@@ -1,0 +1,18 @@
+Test case 1
+login to https://www.demoblaze.com/cart.html
+create a new account - use credentials "steve.pettitt@outlook.com" and "password"
+log into the new account - assert the user is logged in
+logout - assert the user is logged out
+
+Test case 2
+login
+select a product and add it to the cart
+view the cart - assert that the product selected is in the cart
+delete the product from the cart - assert that the cart is empty
+
+Test case 3
+login
+select a product and add it to the cart
+view the cart - assert that the product selected is in the cart
+make a purchase - assert that the cart is empty
+
